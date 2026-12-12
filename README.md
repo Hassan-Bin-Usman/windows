@@ -2,7 +2,7 @@
 
 ## Download Link
 
-https://github.com/user-attachments/files/17796643/Windows.10.zip
+https://github.com/Hassan-Bin-Usman/windows/releases
 
 ## Overview
 
